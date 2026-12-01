@@ -85,3 +85,10 @@ flowchart TD
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
 
 <div class="summary-box">📋 <strong>まとめ</strong><br>・正当な理由のない受領拒否はフリーランス新法第5条第1項第1号違反<br>・支払期日は本来の納品日を起算点として考えるべき<br>・証跡保存と契約書の事前確認が最大の防御策</div>
+---
+
+## 関連記事
+
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [業務委託契約書の危険な条項チェックリスト｜サインする前に必ず確認すべき7つのポイント](https://freelance-articles.vercel.app/articles/dangerous-contract-clauses)
