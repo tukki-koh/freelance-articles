@@ -314,3 +314,10 @@
 - 相手の「仕様と違う」という主張に対し、仕様書・メールのやり取りで反証する
 
 **選択肢B：行政申告（フリーランス新法・下請法）を
+---
+
+## 関連記事
+
+- [フリーランス新法「60日ルール」とは？支払い遅延の罰則・遅延利息・報酬未払い時の対処法を条文付きで完全解説【2025年最新版】](https://freelance-articles.vercel.app/articles/60day-rule-violation)
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [フリーランス報酬の支払い遅延｜法的根拠と段階別の対処法【2024年最新】](https://freelance-articles.vercel.app/articles/late-payment-response)
