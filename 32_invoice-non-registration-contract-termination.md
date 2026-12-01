@@ -80,3 +80,10 @@ flowchart TD
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
 
 AI診断なら、お手元の契約書や通知文をアップロードするだけで、条文番号付きで違反箇所を特定します。登録は不要です。今すぐ、自分の権利を確認してください。
+---
+
+## 関連記事
+
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [業務委託契約の「即時解除条項」はフリーランス新法違反？30日前予告ルールを解説](https://freelance-articles.vercel.app/articles/instant-termination-illegal)
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
