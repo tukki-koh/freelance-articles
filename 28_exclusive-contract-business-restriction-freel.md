@@ -71,3 +71,10 @@ flowchart TD
 <div class="summary-box">📋 <strong>まとめ</strong><br>専属契約・副業禁止条項は、業務の必要な範囲を超えると優越的地位の濫用としてフリーランス新法第5条第1項第7号違反になります。代償措置の有無と対象範囲が判断の鍵です。</div>
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [フリーランス新法「60日ルール」とは？支払い遅延の罰則・遅延利息・報酬未払い時の対処法を条文付きで完全解説【2025年最新版】](https://freelance-articles.vercel.app/articles/60day-rule-violation)
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [業務委託の「買いたたき」はフリーランス新法違反｜対策と証拠の残し方](https://freelance-articles.vercel.app/articles/price-undercutting)
