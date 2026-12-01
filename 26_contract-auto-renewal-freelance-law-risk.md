@@ -87,3 +87,10 @@ flowchart TD
 今すぐできることは、手元にある契約書の自動更新条項と解約通知期限の文言を、AI診断ツールにそのまま貼り付けて確認することです。条文番号付きで違反箇所が特定されるため、自分で法律を調べる手間がかかりません。
 
 > **[→ 無料で1回、契約書を守る(登録不要・専門知識不要)](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [業務委託契約書の危険な条項チェックリスト｜サインする前に必ず確認すべき7つのポイント](https://freelance-articles.vercel.app/articles/dangerous-contract-clauses)
