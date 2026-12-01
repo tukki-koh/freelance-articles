@@ -79,3 +79,10 @@ flowchart TD
 通報を検討している方も、発注事業者として自社の契約書に不安がある方も、まず確認すべきは「今の契約書がフリーランス新法に違反していないか」です。勧告や命令に発展する前に、条文に基づいた客観的なチェックを行うことで、無用なトラブルと行政処分のリスクを回避できます。
 
 > **[→ 無料で1回、契約書を守る(登録不要・専門知識不要)](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [フリーランスの報酬未払い・支払い遅延への対処法【泣き寝入りしないための完全ガイド】](https://freelance-articles.vercel.app/articles/unpaid-freelance-response)
+- [フリーランスへの発注で「知らなかった」では済まない違反10パターン【発注担当者向け完全ガイド】](https://freelance-articles.vercel.app/articles/ordering-side-compliance)
