@@ -86,3 +86,10 @@ flowchart TD
 自分の目だけで条文違反を見抜くのは困難です。無料診断ツールに契約書をアップロードすれば、条文番号付きで違反箇所を特定できます。
 
 > **[→ 無料で1回、契約書を守る(登録不要・専門知識不要)](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [業務委託契約書の危険な条項チェックリスト｜サインする前に必ず確認すべき7つのポイント](https://freelance-articles.vercel.app/articles/dangerous-contract-clauses)
+- [業務委託契約書の確認すべき10項目【フリーランス新法対応チェックリスト2026】](https://freelance-articles.vercel.app/articles/gyomu-itaku-keiyakusho-check)
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
