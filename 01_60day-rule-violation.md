@@ -220,3 +220,10 @@
 ---
 
 > **👉 登録不要・無料で契約書のリスクをAIチェック → https://freelance-contract-checker.vercel.app/try**
+---
+
+## 関連記事
+
+- [フリーランス報酬の支払い遅延｜法的根拠と段階別の対処法【2024年最新】](https://freelance-articles.vercel.app/articles/late-payment-response)
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [下請法はフリーランスに適用される？資本金規模と適用条件を図解で解説](https://freelance-articles.vercel.app/articles/subcontract-law-applicability)
