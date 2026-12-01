@@ -95,3 +95,10 @@ NDAは「守る範囲」と「守る期間」を業務の実態に即して明�
 自分の目だけで判断するのは危険です。条文番号付きで違反箇所を特定できる無料診断ツールを使えば、専門知識がなくても自分の契約書の問題点をその場で把握できます。
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [業務委託契約書の危険な条項チェックリスト｜サインする前に必ず確認すべき7つのポイント](https://freelance-articles.vercel.app/articles/dangerous-contract-clauses)
+- [業務委託契約書の確認すべき10項目【フリーランス新法対応チェックリスト2026】](https://freelance-articles.vercel.app/articles/gyomu-itaku-keiyakusho-check)
+- [フリーランス新法「60日ルール」とは？支払い遅延の罰則・遅延利息・報酬未払い時の対処法を条文付きで完全解説【2025年最新版】](https://freelance-articles.vercel.app/articles/60day-rule-violation)
