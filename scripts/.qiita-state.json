@@ -1,5 +1,5 @@
 {
-  "nextIndex": 10,
+  "nextIndex": 11,
   "postedSlugs": [
     {
       "slug": "60day-rule-violation",
@@ -135,6 +135,11 @@
       "slug": "harassment-prevention",
       "url": "https://qiita.com/keiyakusho-ai/items/0af48e48971044af563a",
       "postedAt": "2026-11-25T09:40:43.093Z"
+    },
+    {
+      "slug": "freelance-law-applicable-check",
+      "url": "https://qiita.com/keiyakusho-ai/items/3fb8cd6267d9e7b90ef2",
+      "postedAt": "2026-12-02T22:30:31.183Z"
     }
   ]
 }
