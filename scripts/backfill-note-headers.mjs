@@ -87,8 +87,9 @@ for (const n of targets.slice(0, LIMIT)) {
     await page.waitForLoadState('networkidle', { timeout: 30000 }).catch(() => {})
     await page.waitForTimeout(3000)
 
-    const submit = page.getByRole('button', { name: /^(投稿する|更新する)$/, exact: false }).first()
-    await submit.click()
+    // 公開済みの記事は「投稿する」ではなく「更新する」になる
+    const submit = page.locator('button:has-text("更新する"), button:has-text("投稿する")').first()
+    await submit.click({ timeout: 20000 })
     await page.waitForTimeout(6000)
 
     const ok = await hasEyecatch(n.key)

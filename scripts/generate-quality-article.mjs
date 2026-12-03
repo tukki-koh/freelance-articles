@@ -270,17 +270,28 @@ CLUSTER: <英小文字とハイフンのみの分類名>
 SLUG: <英小文字とハイフンのみ。20〜45文字。内容が分かるもの>
 KEYWORDS: <関連キーワードを読点区切りで3〜5個>`
 
-  const res = await anthropic.messages.create({
-    model: 'claude-sonnet-5',
-    max_tokens: 2000,
-    messages: [{ role: 'user', content: prompt }],
-  })
-  const out = res.content.filter(b => b.type === 'text').map(b => b.text).join('')
+  // Sonnet 5 は思考ブロックにも max_tokens を使う。2000では思考で使い切り、
+  // text ブロックが空のまま返ってきて記事生成が毎回失敗していた。
+  // 余裕を持たせたうえで、空だった場合は一度だけやり直す。
+  let out = ''
+  let stop = ''
+  for (let attempt = 1; attempt <= 2 && !out.trim(); attempt++) {
+    const res = await anthropic.messages.create({
+      model: 'claude-sonnet-5',
+      max_tokens: 8000,
+      output_config: { effort: 'low' },
+      messages: [{ role: 'user', content: prompt }],
+    })
+    out = res.content.filter(b => b.type === 'text').map(b => b.text).join('')
+    stop = res.stop_reason
+    if (!out.trim()) console.log(`⚠️ テーマ案が空でした（stop_reason=${stop}）。やり直します`)
+  }
+
   const pick = (k) => out.match(new RegExp(`${k}:\\s*(.+)`))?.[1]?.trim() ?? ''
   const slug = pick('SLUG').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 45)
   const title = pick('TITLE')
   if (!title || slug.length < 8) {
-    throw new Error(`新しいテーマを作れませんでした:\n${out.slice(0, 300)}`)
+    throw new Error(`新しいテーマを作れませんでした (stop_reason=${stop}):\n${out.slice(0, 300)}`)
   }
   console.log('🆕 固定テーマを使い切ったため、新しいテーマを作成しました')
   return {
