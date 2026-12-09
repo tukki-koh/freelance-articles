@@ -1,5 +1,5 @@
 {
-  "nextIndex": 11,
+  "nextIndex": 12,
   "postedSlugs": [
     {
       "slug": "60day-rule-violation",
@@ -140,6 +140,11 @@
       "slug": "freelance-law-applicable-check",
       "url": "https://qiita.com/keiyakusho-ai/items/3fb8cd6267d9e7b90ef2",
       "postedAt": "2026-12-02T22:30:31.183Z"
+    },
+    {
+      "slug": "dangerous-contract-clauses",
+      "url": "https://qiita.com/keiyakusho-ai/items/3e2430c82a9431f72686",
+      "postedAt": "2026-12-09T12:27:23.459Z"
     }
   ]
 }
