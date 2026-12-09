@@ -6,6 +6,8 @@ import { MermaidLoader } from '@/components/MermaidLoader'
 
 type Props = { params: Promise<{ slug: string }> }
 
+const SITE = 'https://freelance-articles.vercel.app'
+
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }))
 }
@@ -14,9 +16,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const article = await getArticle(slug)
   if (!article) return {}
+  const url = `${SITE}/articles/${slug}`
   return {
     title: `${article.title} | フリーランス新法ガイド`,
     description: article.description,
+    alternates: { canonical: url },
+    openGraph: {
+      type: 'article',
+      url,
+      title: article.title,
+      description: article.description,
+      siteName: 'フリーランス新法ガイド',
+    },
+    twitter: { card: 'summary_large_image', title: article.title, description: article.description },
   }
 }
 
@@ -25,8 +37,42 @@ export default async function ArticlePage({ params }: Props) {
   const article = await getArticle(slug)
   if (!article) notFound()
 
+  // 検索エンジンとAI検索に、記事の種類・発行元・パンくずを伝える。
+  // これが無いと記事として認識されず、引用もされにくい。
+  const url = `${SITE}/articles/${slug}`
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': `${url}#article`,
+        headline: article.title,
+        description: article.description,
+        inLanguage: 'ja',
+        mainEntityOfPage: url,
+        author: { '@type': 'Organization', name: 'ワークシールド' },
+        publisher: { '@type': 'Organization', name: 'ワークシールド', url: 'https://freelance-contract-checker.vercel.app' },
+        about: [
+          { '@type': 'Legislation', name: 'フリーランス新法（特定受託事業者に係る取引の適正化等に関する法律）' },
+          { '@type': 'Legislation', name: '下請代金支払遅延等防止法' },
+        ],
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: '記事一覧', item: SITE },
+          { '@type': 'ListItem', position: 2, name: article.title, item: url },
+        ],
+      },
+    ],
+  }
+
   return (
     <div className="max-w-3xl mx-auto px-4 py-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       {/* Mermaid ダイアグラム */}
       <MermaidLoader />
 
