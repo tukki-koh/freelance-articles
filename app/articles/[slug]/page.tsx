@@ -1,4 +1,4 @@
-import { getArticle, getAllSlugs } from '@/lib/articles'
+import { getArticle, getAllSlugs, getAllArticles } from '@/lib/articles'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -36,6 +36,23 @@ export default async function ArticlePage({ params }: Props) {
   const { slug } = await params
   const article = await getArticle(slug)
   if (!article) notFound()
+
+  // 関連記事。語の重なりが多い順に3本選ぶ。
+  // 内部リンクが無いと、記事どうしが孤立して評価が伸びず、回遊もしない。
+  const words = (t: string) => new Set((t.match(/[一-龥ぁ-んァ-ヴー]{2,}/g) ?? []).filter(w => w.length >= 2))
+  const mine = words(article.title)
+  const related = getAllArticles()
+    .filter(a => a.slug !== slug)
+    .map(a => {
+      const theirs = words(a.title)
+      let score = 0
+      for (const w of mine) if (theirs.has(w)) score++
+      return { a, score }
+    })
+    .filter(r => r.score > 0)
+    .sort((x, y) => y.score - x.score)
+    .slice(0, 3)
+    .map(r => r.a)
 
   // 検索エンジンとAI検索に、記事の種類・発行元・パンくずを伝える。
   // これが無いと記事として認識されず、引用もされにくい。
@@ -120,7 +137,42 @@ export default async function ArticlePage({ params }: Props) {
         </span>
       </a>
 
-      <div className="mt-6 text-center">
+      {/* 診断を試すほどではない読者の受け皿 */}
+      <p className="mt-4 text-center text-sm text-slate-500">
+        まずは自分で確認したい方は{' '}
+        <a
+          href="https://freelance-contract-checker.vercel.app/checklist"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-blue-600 underline underline-offset-2 hover:text-blue-700"
+        >
+          無料の契約書チェックリスト13項目
+        </a>
+        {' '}もどうぞ。
+      </p>
+
+      {related.length > 0 && (
+        <section className="mt-12">
+          <h2 className="mb-4 text-sm font-bold tracking-wide text-slate-500">関連する記事</h2>
+          <ul className="space-y-3">
+            {related.map(r => (
+              <li key={r.slug}>
+                <Link
+                  href={`/articles/${r.slug}`}
+                  className="block rounded-xl border border-slate-200 bg-white p-4 transition-colors hover:border-blue-300"
+                >
+                  <p className="text-[15px] font-semibold leading-relaxed text-slate-900">{r.title}</p>
+                  {r.description && (
+                    <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-slate-500">{r.description}</p>
+                  )}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <div className="mt-8 text-center">
         <Link href="/" className="text-sm text-slate-500 hover:text-blue-600 transition-colors">
           ← 他の記事を読む
         </Link>
