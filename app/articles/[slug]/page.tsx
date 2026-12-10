@@ -39,17 +39,25 @@ export default async function ArticlePage({ params }: Props) {
 
   // 関連記事。語の重なりが多い順に3本選ぶ。
   // 内部リンクが無いと、記事どうしが孤立して評価が伸びず、回遊もしない。
-  const words = (t: string) => new Set((t.match(/[一-龥ぁ-んァ-ヴー]{2,}/g) ?? []).filter(w => w.length >= 2))
-  const mine = words(article.title)
+  // 日本語は単語で切れないので、タイトルを2文字ずつの組（バイグラム）にして重なりを数える。
+  // 「業務委託契約」のような塊どうしを比べると一致せず、関連が常に0件になる。
+  const bigrams = (t: string) => {
+    const clean = t.replace(/[^一-龥ぁ-んァ-ヴー0-9A-Za-z]/g, '')
+    const set = new Set<string>()
+    for (let i = 0; i < clean.length - 1; i++) set.add(clean.slice(i, i + 2))
+    return set
+  }
+  const mine = bigrams(article.title)
   const related = getAllArticles()
     .filter(a => a.slug !== slug)
     .map(a => {
-      const theirs = words(a.title)
-      let score = 0
-      for (const w of mine) if (theirs.has(w)) score++
-      return { a, score }
+      const theirs = bigrams(a.title)
+      let hit = 0
+      for (const g of mine) if (theirs.has(g)) hit++
+      // 長いタイトルほど有利にならないよう、重なりの割合で見る
+      return { a, score: hit / Math.max(1, Math.min(mine.size, theirs.size)) }
     })
-    .filter(r => r.score > 0)
+    .filter(r => r.score >= 0.18)
     .sort((x, y) => y.score - x.score)
     .slice(0, 3)
     .map(r => r.a)
