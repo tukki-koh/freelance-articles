@@ -1,5 +1,5 @@
 {
-  "nextIndex": 13,
+  "nextIndex": 14,
   "postedSlugs": [
     {
       "slug": "60day-rule-violation",
@@ -150,6 +150,11 @@
       "slug": "unpaid-freelance-response",
       "url": "https://qiita.com/keiyakusho-ai/items/2b0ee85c835c919f6137",
       "postedAt": "2026-12-16T12:09:46.094Z"
+    },
+    {
+      "slug": "ordering-side-compliance",
+      "url": "https://qiita.com/keiyakusho-ai/items/d189e9d461b15a5a5bd1",
+      "postedAt": "2026-12-23T06:57:25.366Z"
     }
   ]
 }
