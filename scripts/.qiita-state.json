@@ -1,5 +1,5 @@
 {
-  "nextIndex": 14,
+  "nextIndex": 15,
   "postedSlugs": [
     {
       "slug": "60day-rule-violation",
@@ -155,6 +155,11 @@
       "slug": "ordering-side-compliance",
       "url": "https://qiita.com/keiyakusho-ai/items/d189e9d461b15a5a5bd1",
       "postedAt": "2026-12-23T06:57:25.366Z"
+    },
+    {
+      "slug": "freelance-law-vs-subcontract-law",
+      "url": "https://qiita.com/keiyakusho-ai/items/0d1f255c8e3733aabe4e",
+      "postedAt": "2026-12-30T07:43:39.318Z"
     }
   ]
 }
