@@ -85,3 +85,10 @@ flowchart TD
 自分の契約書に改定条項が存在するか、そして現在の報酬額が「著しく低い報酬」に該当する水準かどうかは、条文に照らして確認しない限り判断がつきません。まずは契約書をそのまま無料診断ツールにかけ、違反箇所を条文番号付きで特定することから始めてください。
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [フリーランス新法60日ルールとは？支払い遅延の罰則・遅延利息14.6%の請求方法・内容証明の書き方を条文付きで完全解説【2025年最新版】](https://freelance-articles.vercel.app/articles/60day-rule-violation)
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・遅延利息14.6%・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [フリーランス報酬の支払い遅延｜法的根拠と段階別の対処法【2024年最新】](https://freelance-articles.vercel.app/articles/late-payment-response)
