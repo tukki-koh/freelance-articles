@@ -85,3 +85,10 @@ flowchart TD
 今すぐできることは、手元の契約書をAI診断ツールにかけて、条文番号付きで違反リスクを特定することです。登録不要・無料で診断できます。
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [フリーランス新法60日ルールとは？支払い遅延の罰則・遅延利息14.6%の請求方法・内容証明の書き方を条文付きで完全解説【2025年最新版】](https://freelance-articles.vercel.app/articles/60day-rule-violation)
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・遅延利息14.6%・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [業務委託の「買いたたき」はフリーランス新法違反｜対策と証拠の残し方](https://freelance-articles.vercel.app/articles/price-undercutting)
