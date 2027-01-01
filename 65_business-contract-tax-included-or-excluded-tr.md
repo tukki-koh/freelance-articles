@@ -92,3 +92,10 @@ Gに該当する場合、速やかに契約書の修正を求める権利があ�
 自分で条文を一つひとつ照らし合わせるのは時間がかかります。まずは契約書をそのままアップロードし、違反箇所を条文番号付きで特定してもらうのが最も確実な方法です。
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [フリーランスへの発注で「知らなかった」では済まない違反10パターン【発注担当者向け完全ガイド】](https://freelance-articles.vercel.app/articles/ordering-side-compliance)
+- [フリーランス新法と下請法の違いを5分で理解する【どちらが自分に適用されるか完全解説】](https://freelance-articles.vercel.app/articles/freelance-law-vs-subcontract-law)
