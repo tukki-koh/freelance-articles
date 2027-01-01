@@ -90,3 +90,10 @@ flowchart TD
 自分で条文を照らし合わせるのは時間がかかります。該当条項をコピーして貼り付けるだけで、AIが条文番号付きで違反箇所を特定します。
 
 > **[→ 無料で1回、契約書を守る(登録不要・専門知識不要)](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・遅延利息14.6%・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [業務委託の「買いたたき」はフリーランス新法違反｜対策と証拠の残し方](https://freelance-articles.vercel.app/articles/price-undercutting)
+- [業務委託契約の「即時解除条項」はフリーランス新法違反？30日前予告ルールを解説](https://freelance-articles.vercel.app/articles/instant-termination-illegal)
