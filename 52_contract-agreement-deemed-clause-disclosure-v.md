@@ -77,3 +77,10 @@ flowchart TD
 今手元にある契約書を開いて、「報酬額」「支払期日」「業務内容」が本文中に明記されているか、それとも「規約を参照」となっているかを確認してください。規約に委ねられている場合、それはフリーランス新法第3条第1項違反の兆候です。
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [下請法はフリーランスに適用される？資本金規模と適用条件を図解で解説](https://freelance-articles.vercel.app/articles/subcontract-law-applicability)
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [フリーランスの報酬未払い・支払い遅延への対処法【泣き寝入りしないための完全ガイド】](https://freelance-articles.vercel.app/articles/unpaid-freelance-response)
