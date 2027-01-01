@@ -76,3 +76,10 @@ flowchart TD
 自分だけで条文を照らし合わせて判断するのは負担が大きい作業です。今すぐできる一番簡単な一歩は、契約書と更新通告の内容をAI診断にかけて、違反箇所を条文番号付きで特定することです。
 
 > **[→ 無料で1回、契約書を守る(登録不要・専門知識不要)](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・遅延利息14.6%・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [業務委託契約書の危険な条項チェックリスト｜サインする前に必ず確認すべき7つのポイント](https://freelance-articles.vercel.app/articles/dangerous-contract-clauses)
