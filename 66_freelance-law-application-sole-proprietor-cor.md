@@ -85,3 +85,10 @@ flowchart TD
 現在の契約書・発注書面が、フリーランス新法第3条・第4条・第5条の要件を満たしているかを確認してください。自分では判断が難しい条文の該当箇所も、AIなら条文番号付きで指摘できます。
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [下請法はフリーランスに適用される？資本金規模と適用条件を図解で解説](https://freelance-articles.vercel.app/articles/subcontract-law-applicability)
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [フリーランスの報酬未払い・支払い遅延への対処法【泣き寝入りしないための完全ガイド】](https://freelance-articles.vercel.app/articles/unpaid-freelance-response)
