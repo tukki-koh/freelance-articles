@@ -71,3 +71,10 @@ flowchart TD
 今結んでいる複数の業務委託契約書を手元に用意し、それぞれの給付受領日と支払期日が60日ルールの範囲内に収まっているか確認してください。契約が分割されている理由が業務実態と一致しているかも重要な確認ポイントです。
 
 > **[→ 無料で1回、契約書を守る(登録不要・専門知識不要)](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [フリーランス新法60日ルールとは？支払い遅延の罰則・遅延利息14.6%の請求方法・内容証明の書き方を条文付きで完全解説【2025年最新版】](https://freelance-articles.vercel.app/articles/60day-rule-violation)
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・遅延利息14.6%・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [フリーランス報酬の支払い遅延｜法的根拠と段階別の対処法【2024年最新】](https://freelance-articles.vercel.app/articles/late-payment-response)
