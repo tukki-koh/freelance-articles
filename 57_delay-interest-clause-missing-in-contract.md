@@ -75,3 +75,10 @@ flowchart TD
 まずは手元の契約書を開き、支払期日と遅延損害金に関する条項が存在するか、存在する場合はフリーランス新法の基準を満たしているかを確認してください。自分で条文と照らし合わせるのが難しい場合は、AI診断で条文番号付きの違反箇所を特定することができます。
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [フリーランス新法60日ルールとは？支払い遅延の罰則・遅延利息14.6%の請求方法・内容証明の書き方を条文付きで完全解説【2025年最新版】](https://freelance-articles.vercel.app/articles/60day-rule-violation)
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・遅延利息14.6%・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [フリーランス報酬の支払い遅延｜法的根拠と段階別の対処法【2024年最新】](https://freelance-articles.vercel.app/articles/late-payment-response)
