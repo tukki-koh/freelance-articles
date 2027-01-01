@@ -71,3 +71,10 @@ flowchart TD
 契約書なしで業務を始めてしまった状況は、今この瞬間から改善できます。まずはこれまでのチャットやメールを保存し、発注者に「フリーランス新法に基づく書面明示」を求めてください。そして、もし発注者から契約書やメールでの条件提示があったら、その内容が本当にあなたを守る内容になっているか、必ず確認してください。
 
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
+---
+
+## 関連記事
+
+- [下請法はフリーランスに適用される？資本金規模と適用条件を図解で解説](https://freelance-articles.vercel.app/articles/subcontract-law-applicability)
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [フリーランスの報酬未払い・支払い遅延への対処法【泣き寝入りしないための完全ガイド】](https://freelance-articles.vercel.app/articles/unpaid-freelance-response)
