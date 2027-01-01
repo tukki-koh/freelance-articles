@@ -89,3 +89,10 @@ flowchart TD
 > **[→ 無料で1回、契約書を守る（登録不要・専門知識不要）](https://freelance-contract-checker.vercel.app/try)**
 
 30秒で、あなたの契約書のどこが問題なのか、条文番号付きで specificに分かります。今の不安を、今日のうちに解消してください。
+---
+
+## 関連記事
+
+- [フリーランス新法 支払い遅延 罰則 完全ガイド【2024年最新版】60日ルール・計算方法・遅延利息14.6%・契約書チェックリスト10項目を専門家が解説](https://freelance-articles.vercel.app/articles/contract-checklist)
+- [中小企業がフリーランスに発注する際の注意点｜フリーランス新法で変わった義務を解説](https://freelance-articles.vercel.app/articles/sme-freelance-ordering-caution)
+- [フリーランス新法、あなたの契約は対象？5分でわかる適用チェックリスト【2025年最新版】](https://freelance-articles.vercel.app/articles/freelance-law-applicable-check)
